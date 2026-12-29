@@ -1,0 +1,5 @@
+__pycache__/
+node_modules/
+backend/keys.json
+ml/model.joblib
+ml/data/*.csv

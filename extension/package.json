@@ -1,0 +1,8 @@
+{
+  "name": "cybershield-extension",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "esbuild src/channel.js --bundle --format=esm --outfile=channel.js" },
+  "dependencies": { "@noble/post-quantum": "0.5.2" },
+  "devDependencies": { "esbuild": "0.25.0" }
+}
